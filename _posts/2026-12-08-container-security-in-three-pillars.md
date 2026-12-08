@@ -203,6 +203,8 @@ The objective is simple: detect suspicious activities and respond before an atta
 
 ## 4. How the Three Pillars Work Together
 
+![Container Security Lifecycle](../images/2025/2026/12/docker-workflow.png)
+
 These three areas should not be treated as independent security activities.
 
 They complement one another throughout the container lifecycle.
