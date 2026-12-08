@@ -8,9 +8,39 @@ permalink: /about/
 
 `I do not know what I may appear to the world, but to myself I seem to have been only like a boy playing on the sea shore, and diverting myself in now and then finding a smooother pebble or a prettier shell than ordinary, whilist the greater ocean of truth lay all undiscovered before me.`
 
-In this blog I will be writing primarily about my learning on: Cloud security, AI security, Application security, and Backend Software. 
+I have been professionally building and shipping secure software for 3 years now, and I have been a Microsoft MVP (cloud security and DevsecOps) for 2 years.
+
+In this blog I will be writing primarily about my learning on: 
+1. **Secure DevOps** 
+2. **Security in backend software and cloud.**
 
 All posts assume no, or little, prior knowledge of the subject matter and therefore should be useful regardless of your level of experience.
+
+I have built and shipped solutions that serves millions of users.
+
+Some of the organizations I have worked with in developing solutions include:
+
+- [UN](https://www.un.org)
+- [Microsoft](https://www.microsoft.com)
+- [Safaricom PLC](https://www.safaricom.co.ke)
+- [Verge Advisory Partners LLP](https://www.vergeadvisorypartners.co.ke)
+
+I have also had the opportunity to collaborate with government to build and ship secure solutions:
+
+- Government Of Kenya
+
+I have a keen interest in technology and My focus is:
+
+- Secure DevOps - DevSecOps
+- Cloud Security
+- Application Security
+- Backend Software Engineering.
+
+I have a passion for learning, teaching and mentorship to share my knowledge, as well as consulting.
+
+Drop me a line.
+
+ronvi035 -at- gmail.com
 
 LinkedIn - [Linkedin.com/in/ronney-otieno](https://www.linkedin.com/in/ronney-otieno)
 

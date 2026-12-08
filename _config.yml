@@ -18,8 +18,8 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-author: ronney otieno
-title: "I'm ronney - Backend Software & Security"
+author: i am ronney otieno
+title: "secure DevOps, CloudSec & Backend."
 email: "ronvi035@gmail.com"
 description: "If you are not getting better, you are getting worse."
 baseurl: "/Blog" # the subpath of your site, e.g. /blog  
